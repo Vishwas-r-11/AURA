@@ -1,0 +1,11 @@
+{
+  "provider": "xAI Grok",
+  "docsUrl": "https://docs.x.ai",
+  "checkedDate": "2026-12-11",
+  "baseUrl": "https://api.x.ai/v1",
+  "models": {
+    "text": "grok-4.7-fast",
+    "vision": "grok-4.7",
+    "stt": "grok-voice-transcribe-2.0"
+  }
+}
